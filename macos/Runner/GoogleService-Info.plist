@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>253042699959-9ga2kbv6rr2pf1v68g3jsm1db7su4ar0.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.253042699959-9ga2kbv6rr2pf1v68g3jsm1db7su4ar0</string>
+	<key>API_KEY</key>
+	<string>AIzaSyCdPCm7LYLzlTDToxe54h24H1MfD2GqYRo</string>
+	<key>GCM_SENDER_ID</key>
+	<string>253042699959</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.example.task</string>
+	<key>PROJECT_ID</key>
+	<string>task-d62c5</string>
+	<key>STORAGE_BUCKET</key>
+	<string>task-d62c5.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:253042699959:ios:915054d5a98cfcbb6ca732</string>
+	<key>DATABASE_URL</key>
+	<string>https://task-d62c5-default-rtdb.firebaseio.com</string>
+</dict>
+</plist>
